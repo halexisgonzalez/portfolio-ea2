@@ -18,7 +18,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
     <article className={`card card-hoverable ${styles.card}`}>
       <Link to={`/projects/${project.id}`} className={styles.media}>
         {project.image ? (
-          <img src={project.image} alt="" loading="lazy" />
+          <img src={`${import.meta.env.BASE_URL}${project.image}`} alt="" loading="lazy" />
         ) : (
           <ProjectArt project={project} />
         )}

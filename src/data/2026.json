@@ -1,5 +1,26 @@
 {
   "year": 2026,
-  "students": [],
-  "projects": []
+  "students": [
+    {
+      "id": "alvaro-imaz",
+      "name": "Alvaro Imaz",
+      "github": "https://github.com/AlvaroCs2020",
+      "linkedin": "https://www.linkedin.com/in/alvaro-imaz-103859211/",
+      "bio": "Desarrollador de software y firmware, estudiante de 4.º año de Ingeniería Electrónica.",
+      "projectIds": ["afinador-automatico"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "afinador-automatico",
+      "name": "Afinador de Guitarra Automático",
+      "description": "Acondicionamiento de la señal de un micrófono electret para leerla con una Blue Pill y, mediante un control a lazo cerrado, afinar automáticamente una guitarra criolla en afinación estándar.",
+      "studentIds": ["alvaro-imaz"],
+      "categories": ["Amplificadores realimentados", "Amplificadores operacionales", "Filtros activos", "Audio"],
+      "technologies": ["KiCad", "Blue Pill", "PlatformIO"],
+      "repository": "https://github.com/AlvaroCs2020/AutomaticGuitarTunerHw",
+      "image": "images/proyectos/afinador-automatico.png",
+      "featured": true
+    }
+  ]
 }
