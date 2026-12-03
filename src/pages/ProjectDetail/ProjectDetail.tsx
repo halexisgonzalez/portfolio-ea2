@@ -28,7 +28,7 @@ export function ProjectDetail() {
       <div className={`container ${styles.layout}`}>
         <div className={styles.media}>
           {project.image ? (
-            <img src={project.image} alt="" />
+            <img src={`${import.meta.env.BASE_URL}${project.image}`} alt="" />
           ) : (
             <ProjectArt project={project} size="large" />
           )}
