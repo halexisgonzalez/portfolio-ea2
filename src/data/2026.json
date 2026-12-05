@@ -19,7 +19,7 @@
       "categories": ["Amplificadores realimentados", "Amplificadores operacionales", "Filtros activos", "Audio"],
       "technologies": ["KiCad", "Blue Pill", "PlatformIO"],
       "repository": "https://github.com/AlvaroCs2020/AutomaticGuitarTunerHw",
-      "image": "images/proyectos/afinador-automatico.png",
+      "image": "images/proyectos/afinador-automatico.jpeg",
       "featured": true
     }
   ]
