@@ -15,6 +15,35 @@
       "projectIds": [
         "afinador-automatico-guitarra"
       ]
+    },
+    {
+      "id": "david-airut",
+      "name": "David Airut",
+      "github": "https://github.com/davideairut-eng",
+      "projectIds": [
+        "luxometro"
+      ]
+    },
+    {
+      "id": "salas",
+      "name": "Joaquin Salas",
+      "projectIds": [
+        "luxometro"
+      ]
+    },
+    {
+      "id": "vega",
+      "name": "Tomas Vega",
+      "projectIds": [
+        "luxometro"
+      ]
+    },
+    {
+      "id": "zacco",
+      "name": "Facundo Zacco",
+      "projectIds": [
+        "luxometro"
+      ]
     }
   ],
   "projects": [
@@ -41,6 +70,29 @@
       ],
       "repository": "https://github.com/AlvaroCs2020/AutomaticGuitarTunerHw",
       "image": "images/proyectos/afinador-automatico-guitarra.jpg",
+      "featured": true
+    },
+    {
+      "id": "luxometro",
+      "name": "Luxómetro",
+      "description": "Luxómetro con microcontrolador STM32F103C8T6 (Blue Pill) y etapa de acondicionamiento analógico activo con amplificadores operacionales para la medición de iluminancia.",
+      "studentIds": [
+        "david-airut",
+        "salas",
+        "vega",
+        "zacco"
+      ],
+      "categories": [
+        "Instrumentación",
+        "Amplificadores operacionales"
+      ],
+      "technologies": [
+        "STM32",
+        "KiCad",
+        "LTspice"
+      ],
+      "repository": "https://github.com/davideairut-eng/Luxometro",
+      "image": "images/proyectos/luxometro.jpg",
       "featured": true
     }
   ]
